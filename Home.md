@@ -37,7 +37,10 @@ we can also perform injection via methods and with the use of DI frameworks dire
 So that’s really all there is to DI. 
 <b>At its most basic it is just passing dependencies into a class rather than instantiating them directly in the class.</b>
 
+<b> problem</b>
 If we imagine trying to create classes for each part of an engine we can see that we would soon end up with possibly hundreds of classes with a complicated tree (more accurately it is a graph) structure of dependencies.
+
+![](https://je-ict-live-techblog-assets-eu-west-1.s3.amazonaws.com/wp-content/uploads/2015/10/di_graph.png)
 
 
 
