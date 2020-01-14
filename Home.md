@@ -58,3 +58,17 @@ Dagger took the approach of moving a lot of its workload to compile time rather 
 
 <b>reference</b>
 https://tech.just-eat.com/2015/10/26/dependency-injection-on-android/
+
+<b>Dagger 1<,b>
+Dagger 1 uses compile time to figure out bindings but also uses reflection, and although it is not used to instantiate objects, it is used for graph composition.
+
+All this process happens at runtime, where Dagger tries to figure out how everything fits together, so there is a price to pay: inefficiency sometimes and difficulties when debugging.
+
+<b>Dagger 2</b>
+Dagger1 VS Dagger 2
+
+No reflection at all: graph validation, configurations and preconditions at compile time.
+Easy debugging and fully traceable: entirely concrete call stack for provision and creation.
+More performance: according to google they gained 13% of processor performance.
+Code obfuscation: it uses method dispatch, like hand written code.
+Of course all this cool features come with a price, which makes it less flexible: for instance, there is no dynamism due to the lack of reflection
